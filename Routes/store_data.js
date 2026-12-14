@@ -1,7 +1,7 @@
 console.log('in store data')
 const route = require('express').Router()
-var firebase = require('firebase/app');
-require('firebase/database')
+var firebase = require('firebase/compat/app');
+require('firebase/compat/database')
 
 const firebaseConfig = {
     apiKey: "AIzaSyDL1yYPQ8Ntigkdjv4qymkqhoQ8YfhQjVU",
